@@ -18,3 +18,5 @@ dependencies = [
     "reportlab>=4.0",
     "python-dotenv>=1.0",
 ]
+[tool.poetry]
+package-mode = false
