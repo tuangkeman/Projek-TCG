@@ -8,6 +8,8 @@ authors = [
     { name = "Okky", email = "okkyituokky@gmail.com"},
     { name = "Brayen", email = "r.fkr147@gmail.com"}
 ]
+
+
 requires-python = ">=3.12,<4"
 dependencies = [
     "streamlit>=1.50",
@@ -18,5 +20,7 @@ dependencies = [
     "reportlab>=4.0",
     "python-dotenv>=1.0",
 ]
+
+
 [tool.poetry]
 package-mode = false
