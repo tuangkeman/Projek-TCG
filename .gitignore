@@ -3,9 +3,12 @@
 venv/
 __pycache__/
 *.pyc
+
+
 src/data/users.json
 src/data/pengaturan_ai.json
 src/data/saves/
 src/data/cache/
 uv.lock
+
 src/data/.gitkeep

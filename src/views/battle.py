@@ -83,7 +83,7 @@ def tampilkan_persiapan(data_app):
         format_func=format_nama_di_deck,
     )
     st.button(
-        "🔀 Acak 3 kartu dari deck",
+        "Acak 3 kartu dari deck",
         on_click=acak_pilihan_3_kartu,
         args=(len(kartu_deck),),
     )

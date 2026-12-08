@@ -84,7 +84,7 @@ def tampilkan_detail_kartu(data_app, kartu):
                 st.rerun()
 
         tampilkan_tombol_ai(
-            teks_tombol="🤖 Ringkas kartu ini dengan AI",
+            teks_tombol="Ringkas kartu ini dengan AI",
             kunci_cache=("card", kartu["id"]),
             fungsi_tanya=ai.ringkas_satu_kartu,
             data_dikirim=kartu,
@@ -206,7 +206,7 @@ def tampilkan_halaman(data_app):
             tampilkan_detail_kartu(data_app, data_app.katalog_kartu[id_detail])
 
     # Grafik batang perbandingan jumlah tipe (Koleksi vs Deck)
-    with st.expander("📊 Grafik jumlah kartu per tipe", expanded=True):
+    with st.expander("Grafik jumlah kartu per tipe", expanded=True):
         perbandingan = hitung_perbandingan_tipe(data_app)
         grafik = visualisasi.grafik_batang_tipe(perbandingan, "Jumlah kartu per tipe: koleksi dan deck")
         tampilkan_grafik(grafik)
