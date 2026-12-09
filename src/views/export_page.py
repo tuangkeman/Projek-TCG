@@ -26,7 +26,7 @@ def tampilkan_halaman(data_app):
     kolom_1, kolom_2, kolom_3 = st.columns(3)
 
     kolom_1.download_button(
-        "📊 Excel (koleksi, deck, statistik)",
+        "Excel (koleksi, deck, statistik)",
         buat_file_excel(progres, data_app.katalog_kartu),
         "koleksi_tcg.xlsx",
         TIPE_FILE_EXCEL,

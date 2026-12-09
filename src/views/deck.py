@@ -84,7 +84,7 @@ def tampilkan_pengelola_deck(data_app):
 
 
 def tampilkan_rekomendasi_ai(data_app):
-    st.subheader("🤖 Rekomendasi deck dari AI")
+    st.subheader("Rekomendasi deck dari AI")
     kartu_dimiliki = data_app.ambil_kartu_dimiliki()
 
     if len(kartu_dimiliki) < 3:
@@ -238,7 +238,7 @@ def tampilkan_halaman(data_app):
     # Bagian Grafik analisis deck (Batang & Radar)
     if progres.koleksi:
         st.divider()
-        st.subheader("📊 Grafik deck")
+        st.subheader("Grafik deck")
         kolom_batang, kolom_radar = st.columns(2)
 
         with kolom_batang:
@@ -269,7 +269,7 @@ def tampilkan_halaman(data_app):
     # Bagian Ringkasan Deck dari AI
     if kartu_di_deck:
         st.divider()
-        st.subheader("🤖 Ringkasan deck dari AI")
+        st.subheader("Ringkasan deck dari AI")
         tampilkan_tombol_ai(
             teks_tombol="Ringkas deck saya",
             kunci_cache=("deck", tuple(progres.deck)),
